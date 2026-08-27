@@ -177,7 +177,7 @@ export const contactDetails = {
   phone: "+971 58 877 2384",
   phoneHref: "tel:+971588772384",
   whatsapp: "+971 58 877 2384",
-  whatsappHref: "https://wa.me/971588772384",
+  whatsappHref: "https://wa.me/15107881613",
   botim: "+971 58 877 2384",
   email: "info@rewave-fz.com", // placeholder — pending confirmed ReWave domain
   emailHref: "mailto:info@rewave-fz.com",

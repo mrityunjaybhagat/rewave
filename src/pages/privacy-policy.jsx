@@ -20,8 +20,9 @@ export default function PrivacyPolicy() {
         <div className="container">
           <Reveal>
             <div className={styles.policyContent}>
-              {/* <h2>Privacy Policy of {brand.name}</h2> */}
-
+              <div className={styles.coreItem   }>
+              <h2>Privacy Policy of {brand.name}</h2>
+                </div>
               <p>{privacyPolicy.intro}</p>
 
               {privacyPolicy.sections.map((section) => (
