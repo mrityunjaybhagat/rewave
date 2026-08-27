@@ -1,0 +1,50 @@
+.hero {
+  position: relative;
+  background:
+    radial-gradient(ellipse 900px 500px at 15% 0%, rgba(20,163,157,0.18), transparent 60%),
+    radial-gradient(ellipse 700px 500px at 100% 100%, rgba(63,172,106,0.14), transparent 55%),
+    var(--navy-950);
+  padding: 168px 0 96px;
+  overflow: hidden;
+}
+
+.inner { position: relative; z-index: 2; }
+
+.crumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: rgba(255,255,255,0.5);
+  margin-bottom: 22px;
+}
+.crumb a { color: rgba(255,255,255,0.75); transition: color .15s ease; }
+.crumb a:hover { color: var(--teal-500); }
+.current { color: var(--teal-500); }
+
+.hero h1 {
+  color: #fff;
+  font-size: clamp(32px, 5vw, 50px);
+  font-weight: 700;
+  max-width: 640px;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  color: rgba(255,255,255,0.65);
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 560px;
+}
+
+.wave {
+  position: absolute;
+  left: 0; right: 0; bottom: -2px;
+  width: 100%;
+  height: 60px;
+  --wave-fill: #ffffff;
+}
+
+@media (max-width: 640px) {
+  .hero { padding: 140px 0 70px; }
+}

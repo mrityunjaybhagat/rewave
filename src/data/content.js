@@ -1,0 +1,211 @@
+// ---------------------------------------------------------------------------
+// Centralized content for ReWave FZ-LLC.
+// Copy is carried over from the existing site content (previously published
+// under the Evora Traders brand) and rebranded to ReWave FZ-LLC per the
+// client's rebrand brief. Factual details (address, phone numbers, category
+// names, quotes, stats) are preserved as-is. See README for the two
+// placeholders (email domain, social links) that need client confirmation.
+// ---------------------------------------------------------------------------
+
+export const brand = {
+  name: "ReWave FZ-LLC",
+  shortName: "ReWave",
+  legalLine: "REWAVE FZ-LLC",
+};
+
+export const nav = [
+  { label: "Home", to: "/" },
+  { label: "About", to: "/about" },
+  { label: "Products", to: "/products" },
+  { label: "Contact Us", to: "/contact" },
+];
+
+export const hero = {
+  eyebrow: "ReWave FZ-LLC",
+  heading: "Re-Defining Recycling for a Greener Tomorrow",
+  subtext:
+    "ReWave FZ-LLC specializes in the procurement, processing, and distribution of recyclable Rubber, Paper, and Metal products.",
+  cta: { label: "Contact Now", to: "/contact" },
+  secondaryCta: { label: "View Our Products", to: "/products" },
+};
+
+export const stats = [
+  { value: "6.08 billion", label: "Tyre Recycled", accent: false },
+  { value: "1 Recycle paper", label: "saves 17 Trees", accent: true },
+  { value: "630 million MT", label: "Steel from scrap metal recycled annually", accent: false },
+];
+
+export const whoWeAre = {
+  eyebrow: "Who We Are?",
+  heading: "Who We Are?",
+  body: "At ReWave FZ-LLC, we are dedicated to pioneering a sustainable future through our commitment to the recycling industry. Our vision is to be a leading force in promoting environmental responsibility by offering high-quality recycled materials to industries worldwide. By championing the circular economy, we aim to minimize waste, conserve natural resources, and contribute to a cleaner, greener planet.",
+  cta: { label: "See More", to: "/about" },
+  image: "https://evoratraders.com/images/about_part.png",
+};
+
+export const whyChooseUs = {
+  heading: "Why Choose Us?",
+  subheading: "Delivering Excellence, Sustainability, and Reliability in Every Step of the Process",
+  items: [
+    {
+      title: "Global Reach",
+      body: "With over reach in more than 30 countries, we procure and supply high quality recyclable materials.",
+      icon: "globe",
+    },
+    {
+      title: "Uncompromising Quality",
+      body: "Rigorous quality control ensures our products meet international standards & client expectations.",
+      icon: "check",
+    },
+    {
+      title: "Sustainable Practices",
+      body: "Committed to eco-friendly recycling, reducing waste, and promoting a circular economy.",
+      icon: "leaf",
+    },
+    {
+      title: "Customer-Centric Approach",
+      body: "Tailored solutions and dedicated support to meet your unique business needs.",
+      icon: "handshake",
+    },
+  ],
+};
+
+export const scrapIndustries = {
+  heading: "Our Scrap Industries",
+  subheading: "Delivering Excellence, Sustainability, and Reliability in Every Step of the Process",
+  items: [
+    { name: "Tyre Scrap", image: "https://evoratraders.com/images/industries1.png" },
+    { name: "Metal Scrap", image: "https://evoratraders.com/images/industries2.png" },
+    { name: "Paper Scrap", image: "https://evoratraders.com/images/industries3.png" },
+  ],
+};
+
+export const quotes = [
+  { text: "The greatest threat to our planet is the belief that someone else will save it.", author: "Robert Swan" },
+  { text: "Recycling turns things into other things. Which is like magic.", author: "Anonymous" },
+  { text: "We do not inherit the earth from our ancestors, we borrow it from our children.", author: "Native American Proverb" },
+  { text: "Recycling is a good thing to do. It makes us feel good. It is an easy way to make a difference.", author: "Chris Noth" },
+  { text: "The Earth is what we all have in common.", author: "Wendell Berry" },
+  { text: "It's not just about saving the earth; it's about saving ourselves.", author: "Anonymous" },
+];
+
+export const coreValues = {
+  heading: "Our Core Value",
+  subheading: "Delivering Excellence, Sustainability, and Reliability in Every Step of the Process",
+  items: [
+    {
+      title: "Quality",
+      body: "With over reach in more than 30 countries, we procure and supply high quality recyclable materials.",
+      icon: "check",
+    },
+    {
+      title: "Commitment",
+      body: "Committed to eco-friendly recycling, reducing waste, and promoting a circular economy.",
+      icon: "heart",
+    },
+    {
+      title: "Integrity",
+      body: "Rigorous quality control ensures our products meet international standards and client expectations.",
+      icon: "shield",
+    },
+    {
+      title: "Service & Excellence",
+      body: "Tailored solutions and dedicated support to meet your unique business needs.",
+      icon: "layers",
+    },
+  ],
+};
+
+export const globalReach = {
+  heading: "Global Reach – Connecting Markets Worldwide",
+  subheading: "With years of experience, we export thousands of tons of rubber scrap annually, serving industries across numerous countries.",
+  flagCount: 47,
+  flagBase: "https://evoratraders.com/images/flag_img",
+};
+
+export const aboutIntro = {
+  heading: "About Us",
+  subtext: "With years of expertise, we are engaged in high quality scrap material worldwide for recycling & reducing waste and promoting sustainability",
+};
+
+export const productsIntro = {
+  heading: "Our Product",
+  subtext: "With years of expertise, we are engaged in high quality scrap material worldwide for recycling & reducing waste and promoting sustainability",
+};
+
+export const productCategories = [
+  {
+    name: "Tyre Scrap",
+    image: "https://evoratraders.com/images/tyre_scrap.png",
+    items: [
+      { name: "Crumb Rubber", image: "https://evoratraders.com/images/crumb_rubber.png" },
+      { name: "Steel Wires", image: "https://evoratraders.com/images/steel_wires.png" },
+      { name: "Textile Fiber", image: "https://evoratraders.com/images/textile_fiber.png" },
+    ],
+  },
+  {
+    name: "Metal Scrap",
+    image: "https://evoratraders.com/images/metal_scrap.png",
+    items: [
+      { name: "Steel Beams", image: "https://evoratraders.com/images/steel_beams.png" },
+      { name: "Steel Pipes", image: "https://evoratraders.com/images/steel_pipes.png" },
+      { name: "Metal Frames", image: "https://evoratraders.com/images/metal_frames.png" },
+    ],
+  },
+  {
+    name: "Paper Scrap",
+    image: "https://evoratraders.com/images/paper_scrap.png",
+    items: [
+      { name: "Cardboard Boxes", image: "https://evoratraders.com/images/cardboard_boxes.png" },
+      { name: "Paper", image: "https://evoratraders.com/images/paper.png" },
+      { name: "Paper Tray", image: "https://evoratraders.com/images/paper_tray.png" },
+    ],
+  },
+];
+
+export const contactIntro = {
+  heading: "Contact Us",
+  subtext: "We're here to help and answer any question you might have. We look forward to hearing from you.",
+};
+
+// NOTE — phone number & address are carried over from the current live
+// contact details. Email domain and social links still point to the old
+// evoratraders.com brand; see README — these need a client-confirmed
+// ReWave domain and handles before launch.
+export const contactDetails = {
+  address: "CWEP8575 Compass Building,Al Shohada Road, Al Hamra Industrial Zone-FZ,Ras Al Khaimah, United Arab Emirates.",
+  phone: "+971 58 877 2384",
+  phoneHref: "tel:+971588772384",
+  whatsapp: "+971 58 877 2384",
+  whatsappHref: "https://wa.link/fl03av",
+  botim: "+971 58 877 2384",
+  email: "info@rewave-fz.com", // placeholder — pending confirmed ReWave domain
+  emailHref: "mailto:info@rewave-fz.com",
+};
+
+export const socials = {
+  instagram: "https://www.instagram.com/evoratraders?igsh=MWlrZTJzNzNzM2wwcQ==", // placeholder — pending ReWave handle
+  linkedin: "https://www.linkedin.com/company/evoratraders", // placeholder — pending ReWave handle
+};
+
+export const footerLinks = {
+  product: [
+    { label: "Rubber Scrap", to: "/products" },
+    { label: "Paper Scrap", to: "/products" },
+    { label: "Metal Scrap", to: "/products" },
+  ],
+  company: [
+    { label: "About us", to: "/about" },
+    { label: "Contact us", to: "/contact" },
+  ],
+  legal: [
+    { label: "Privacy Policy", href: "https://evoratraders.com/privacy-policy.html" },
+    { label: "FAQ", to: "/about#core-values" },
+  ],
+};
+
+export const footerBlurb =
+  "Welcome to ReWave FZ-LLC — where innovation meets sustainability. Join us as we transform the way global businesses connect and thrive through ethical sourcing and export of Rubber, Paper, and Metal scrap. Subscribe to stay updated on our journey and industry insights.";
+
+export const copyrightLine = "Copyright © 2025 REWAVE FZ-LLC. Developed By V Care Technologies";
+export const developerHref = "https://www.vcaretechnologies.net/";

@@ -1,0 +1,65 @@
+.slider {
+  position: relative;
+  max-width: 740px;
+  margin: 0 auto;
+  text-align: center;
+  min-height: 200px;
+}
+
+.quoteMark {
+  width: 40px;
+  height: 32px;
+  color: var(--teal-500);
+  opacity: 0.6;
+  margin: 0 auto 22px;
+}
+
+.slide {
+  margin: 0;
+  position: absolute;
+  inset: 0;
+  top: 50px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity .6s var(--ease), transform .6s var(--ease);
+  pointer-events: none;
+}
+.slide.active {
+  opacity: 1;
+  transform: translateY(0);
+  position: relative;
+  top: auto;
+  pointer-events: auto;
+}
+
+.slide p {
+  font-family: var(--font-display);
+  font-size: clamp(20px, 2.6vw, 26px);
+  font-weight: 500;
+  color: #fff;
+  line-height: 1.55;
+  margin-bottom: 18px;
+}
+
+.slide cite {
+  font-style: normal;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--teal-500);
+}
+
+.dots {
+  display: flex;
+  gap: 9px;
+  justify-content: center;
+  margin-top: 40px;
+}
+.dot, .dotActive {
+  border: none;
+  padding: 0;
+  height: 7px;
+  border-radius: 4px;
+  transition: width .25s ease, background .25s ease;
+}
+.dot { width: 7px; background: rgba(255,255,255,0.25); }
+.dotActive { width: 24px; background: var(--green-500); }

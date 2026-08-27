@@ -1,0 +1,104 @@
+.who { padding: 100px 0; }
+
+.whoGrid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.whoMedia img {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  aspect-ratio: 4/3.6;
+  object-fit: cover;
+  box-shadow: var(--shadow-soft);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 12.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal-600);
+  margin-bottom: 16px;
+}
+.eyebrow::before {
+  content: '';
+  width: 20px;
+  height: 2px;
+  background: var(--green-500);
+  display: inline-block;
+  border-radius: 2px;
+}
+
+.whoCopy h2 { font-size: clamp(26px, 3vw, 34px); font-weight: 700; margin-bottom: 18px; }
+.whoCopy p { font-size: 15.5px; line-height: 1.85; }
+
+/* ================= CORE VALUES ================= */
+.core { padding: 30px 0 100px; background: #fff; }
+
+.coreGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 46px 60px;
+}
+
+.coreItem {
+  padding-top: 26px;
+  border-top: 2px solid var(--line);
+  position: relative;
+}
+.coreItem::before {
+  content: '';
+  position: absolute;
+  top: -2px; left: 0;
+  width: 46px; height: 2px;
+  background: linear-gradient(90deg, var(--teal-500), var(--green-500));
+}
+
+.coreIcon {
+  width: 46px; height: 46px;
+  border-radius: 13px;
+  background: linear-gradient(135deg, var(--teal-600), var(--ocean-600));
+  color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 18px;
+}
+
+.coreItem h4 { font-size: 18px; font-weight: 700; margin-bottom: 10px; }
+.coreItem p { font-size: 14.5px; line-height: 1.7; color: var(--body); }
+
+/* ================= GLOBAL REACH ================= */
+.reach { padding: 30px 0 100px; background: var(--neutral-50); }
+
+.flagGrid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 14px;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+.flagGrid img {
+  width: 100%;
+  aspect-ratio: 3/2;
+  object-fit: cover;
+  border-radius: 5px;
+  box-shadow: 0 0 0 1px var(--line);
+  filter: saturate(0.85);
+  transition: transform .2s ease, filter .2s ease;
+}
+.flagGrid img:hover { transform: translateY(-3px); filter: saturate(1.15); }
+
+@media (max-width: 980px) {
+  .whoGrid { grid-template-columns: 1fr; gap: 44px; }
+  .coreGrid { grid-template-columns: 1fr; gap: 34px; }
+  .flagGrid { grid-template-columns: repeat(7, 1fr); }
+}
+@media (max-width: 560px) {
+  .who, .core, .reach { padding-top: 20px; padding-bottom: 70px; }
+  .flagGrid { grid-template-columns: repeat(4, 1fr); }
+}

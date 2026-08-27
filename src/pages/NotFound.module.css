@@ -1,0 +1,24 @@
+.wrap {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  padding: 160px 0 100px;
+  text-align: center;
+}
+.wrap .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.code {
+  font-family: var(--font-display);
+  font-size: 90px;
+  font-weight: 700;
+  background: linear-gradient(100deg, var(--teal-600), var(--ocean-600), var(--green-500));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  line-height: 1;
+}
+.wrap h1 { font-size: 28px; margin: 16px 0 12px; }
+.wrap p { margin-bottom: 30px; max-width: 420px; }
