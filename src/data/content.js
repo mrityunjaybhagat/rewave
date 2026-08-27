@@ -177,12 +177,136 @@ export const contactDetails = {
   phone: "+971 58 877 2384",
   phoneHref: "tel:+971588772384",
   whatsapp: "+971 58 877 2384",
-  whatsappHref: "https://wa.link/971588772384",
+  whatsappHref: "https://wa.me/971588772384",
   botim: "+971 58 877 2384",
   email: "info@rewave-fz.com", // placeholder — pending confirmed ReWave domain
   emailHref: "mailto:info@rewave-fz.com",
 };
 
+export const privacyPolicy = {
+  heading: "Privacy Policy",
+  subtext:
+    "Your privacy is important to us. This policy explains how ReWave FZ-LLC collects, uses, and protects your personal information.",
+
+  intro:
+    "At ReWave FZ-LLC, we are committed to safeguarding your privacy. This Privacy Policy explains how we collect, use, disclose, and protect personal information when you visit our website, contact us, or engage with our services.",
+
+  sections: [
+    {
+      heading: "Information We Collect",
+      intro: "We may collect the following types of information:",
+      items: [
+        {
+          title: "Contact Information",
+          text: "Name, company name, email address, phone number, job title, and other details voluntarily provided by you.",
+        },
+        {
+          title: "Communication Data",
+          text: "Details of enquiries, emails, WhatsApp messages, contact form submissions, and other communications with our team.",
+        },
+        {
+          title: "Usage Information",
+          text: "Information about how you use our website, such as IP address, browser type, device information, pages visited, and access times.",
+        },
+        {
+          title: "Business Information",
+          text: "Information provided in connection with enquiries regarding recyclable rubber, paper, metal, sourcing, procurement, supply, or related business requirements.",
+        },
+      ],
+    },
+
+    {
+      heading: "How We Use Your Information",
+      items: [
+        { text: "Respond to enquiries, requests, and business communications." },
+        { text: "Provide quotations, commercial information, invoices, order updates, and related services." },
+        { text: "Communicate regarding recyclable materials, sourcing, supply, logistics, and business opportunities." },
+        { text: "Improve our website, services, and customer experience." },
+        { text: "Send updates, newsletters, or business communications where you have agreed to receive them." },
+        { text: "Maintain records relating to our business communications and transactions." },
+        { text: "Comply with applicable legal and regulatory requirements." },
+      ],
+    },
+
+    {
+      heading: "Sharing Your Information",
+      intro:
+        "We do not sell or rent your personal information. Where necessary for legitimate business purposes, information may be shared with:",
+      items: [
+        {
+          title: "Logistics and Shipping Partners",
+          text: "Partners involved in the movement or delivery of materials.",
+        },
+        {
+          title: "Business and Service Partners",
+          text: "Partners supporting procurement, supply, documentation, logistics, or operational requirements.",
+        },
+        {
+          title: "Payment Processors or Financial Institutions",
+          text: "Where required for transactions.",
+        },
+        {
+          title: "Professional Advisers and Service Providers",
+          text: "Where required to support our business operations.",
+        },
+        {
+          title: "Regulatory, Governmental or Legal Authorities",
+          text: "Where disclosure is required by applicable law.",
+        },
+      ],
+    },
+
+    {
+      heading: "Data Security",
+      paragraphs: [
+        "We use reasonable technical and organisational measures designed to protect personal information against unauthorised access, loss, misuse, alteration, or disclosure.",
+        "However, no method of internet transmission or electronic storage can be guaranteed to be completely secure.",
+      ],
+    },
+
+    {
+      heading: "Cookies and Website Analytics",
+      paragraphs: [
+        "Our website may use cookies or similar technologies to improve website functionality, understand how visitors use our website, improve performance and user experience, and collect anonymous or aggregated website statistics.",
+        "You can manage or disable cookies through your browser settings.",
+      ],
+    },
+
+    {
+      heading: "Your Rights",
+      intro:
+        "Depending on your jurisdiction and applicable law, you may have the right to:",
+      items: [
+        { text: "Request access to personal information we hold about you." },
+        { text: "Request correction of inaccurate or incomplete information." },
+        { text: "Request deletion of your information where legally permitted." },
+        { text: "Withdraw consent for marketing communications." },
+        { text: "Object to or restrict certain processing activities where applicable." },
+      ],
+    },
+
+    {
+      heading: "Data Retention",
+      paragraphs: [
+        "We retain personal information only for as long as reasonably necessary for the purposes for which it was collected, including business, contractual, legal, accounting, and regulatory requirements.",
+      ],
+    },
+
+    {
+      heading: "Third-Party Links",
+      paragraphs: [
+        "Our website may contain links to third-party websites or services. ReWave FZ-LLC is not responsible for the privacy practices, content, or security of external websites.",
+      ],
+    },
+
+    {
+      heading: "Changes to This Policy",
+      paragraphs: [
+        "We may update this Privacy Policy from time to time to reflect changes in our business, website, services, or legal requirements. Any updated version will be published on this page.",
+      ],
+    },
+  ],
+};
 export const socials = {
   instagram: "https://www.instagram.com/evoratraders?igsh=MWlrZTJzNzNzM2wwcQ==", // placeholder — pending ReWave handle
   linkedin: "https://www.linkedin.com/company/evoratraders", // placeholder — pending ReWave handle
@@ -199,7 +323,7 @@ export const footerLinks = {
     { label: "Contact us", to: "/contact" },
   ],
   legal: [
-    { label: "Privacy Policy", href: "https://evoratraders.com/privacy-policy.html" },
+    { label: "Privacy Policy", href: "/privacy-policy" },
     { label: "FAQ", to: "/about#core-values" },
   ],
 };
@@ -207,5 +331,5 @@ export const footerLinks = {
 export const footerBlurb =
   "Welcome to ReWave FZ-LLC — where innovation meets sustainability. Join us as we transform the way global businesses connect and thrive through ethical sourcing and export of Rubber, Paper, and Metal scrap. Subscribe to stay updated on our journey and industry insights.";
 
-export const copyrightLine = "Copyright © 2025 REWAVE FZ-LLC. Developed By V Care Technologies";
-export const developerHref = "https://www.vcaretechnologies.net/";
+export const copyrightLine = "Copyright © 2025 REWAVE FZ-LLC. Developed By WebSparKs Technologies Pvt Ltd";
+export const developerHref = "https://websparkstechnologies.com/";

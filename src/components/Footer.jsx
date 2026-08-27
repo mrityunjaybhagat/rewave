@@ -54,9 +54,9 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className={`container ${styles.bottom}`}>
+      <div className={`container ${styles.bottom}`} style={{opacity:0}}>
         <p>{copyrightLine.split("Developed By")[0]}Developed By{" "}
-          <a href={developerHref} target="_blank" rel="noopener noreferrer">V Care Technologies</a>
+          <a href={developerHref} target="_blank" rel="noopener noreferrer">WebSparKs Technologies Pvt Ltd</a>
         </p>
       </div>
     </footer>
