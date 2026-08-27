@@ -22,9 +22,9 @@ export const nav = [
 
 export const hero = {
   eyebrow: "ReWave FZ-LLC",
-  heading: "Re-Defining Recycling for a Greener Tomorrow",
+  heading: "Recycling Today. Reshaping Tomorrow.",
   subtext:
-    "ReWave FZ-LLC specializes in the procurement, processing, and distribution of recyclable Rubber, Paper, and Metal products.",
+    "ReWave FZ-LLC specializes in the global sourcing, trading, and supply of high-quality recyclable Rubber, Paper, Metal, and Plastic materials to recycling industries worldwide.",
   cta: { label: "Contact Now", to: "/contact" },
   secondaryCta: { label: "View Our Products", to: "/products" },
 };
@@ -38,7 +38,7 @@ export const stats = [
 export const whoWeAre = {
   eyebrow: "Who We Are?",
   heading: "Who We Are?",
-  body: "At ReWave FZ-LLC, we are dedicated to pioneering a sustainable future through our commitment to the recycling industry. Our vision is to be a leading force in promoting environmental responsibility by offering high-quality recycled materials to industries worldwide. By championing the circular economy, we aim to minimize waste, conserve natural resources, and contribute to a cleaner, greener planet.",
+  body: "At ReWave FZ-LLC, we are committed to building a more sustainable future by giving recyclable materials renewed purpose. We source and supply quality recycled materials to industries across global markets, supporting responsible resource use and long-term value creation. By promoting the circular economy, we help extend the life of materials, reduce waste, conserve natural resources, and contribute to a cleaner, more sustainable world.",
   cta: { label: "See More", to: "/about" },
   image: "https://evoratraders.com/images/about_part.png",
 };
@@ -95,22 +95,22 @@ export const coreValues = {
   items: [
     {
       title: "Quality",
-      body: "With over reach in more than 30 countries, we procure and supply high quality recyclable materials.",
+      body: "We procure and supply high-quality recyclable and scrap materials from reliable sources, ensuring consistency and suitability for recycling and industrial requirements.",
       icon: "check",
     },
     {
       title: "Commitment",
-      body: "Committed to eco-friendly recycling, reducing waste, and promoting a circular economy.",
+      body: "We are committed to responsible recycling and sustainable material trading, helping reduce waste, conserve resources, and promote the circular economy.",
       icon: "heart",
     },
     {
       title: "Integrity",
-      body: "Rigorous quality control ensures our products meet international standards and client expectations.",
+      body: "We maintain transparent and ethical business practices across our global sourcing and supply network, building trusted and long-term relationships with customers and suppliers.",
       icon: "shield",
     },
     {
       title: "Service & Excellence",
-      body: "Tailored solutions and dedicated support to meet your unique business needs.",
+      body: "We provide reliable sourcing, efficient supply, and tailored recyclable material solutions to meet the specific requirements of our customers across international markets.",
       icon: "layers",
     },
   ],
@@ -125,7 +125,7 @@ export const globalReach = {
 
 export const aboutIntro = {
   heading: "About Us",
-  subtext: "With years of expertise, we are engaged in high quality scrap material worldwide for recycling & reducing waste and promoting sustainability",
+  subtext: "With industry expertise and a growing global network, ReWave FZ-LLC sources and supplies quality recyclable materials worldwide, helping businesses recover value from resources while supporting responsible and sustainable material use.",
 };
 
 export const productsIntro = {
