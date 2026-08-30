@@ -36,13 +36,13 @@ export default function Contact() {
                   <a href={contactDetails.whatsappHref} target="_blank" rel="noopener noreferrer">{contactDetails.whatsapp}</a>
                 </div>
               </li>
-              <li>
+              {/* <li>
                 <span className={styles.itemIcon}><Icon name="botim" size={18} /></span>
                 <div>
                   <p className={styles.label}>Botim No.</p>
                   <span>{contactDetails.botim}</span>
                 </div>
-              </li>
+              </li> */}
               <li>
                 <span className={styles.itemIcon}><Icon name="mail" size={18} /></span>
                 <div>

@@ -79,3 +79,15 @@
   .section { padding-top: 70px; }
   .category { padding-bottom: 50px; margin-bottom: 50px; }
 }
+
+
+.section {
+  padding: 110px 0;
+  display: flex;
+  justify-content: center;
+  overflow-x: hidden; /* the wheel intentionally bleeds past the left edge */
+}
+
+@media (max-width: 640px) {
+  .section { padding: 70px 0; }
+}

@@ -5,6 +5,7 @@ import StatsBar from "../components/StatsBar";
 import Icon from "../components/Icon";
 import Reveal from "../components/Reveal";
 import { aboutIntro, whoWeAre, coreValues, globalReach } from "../data/content";
+import worldmap from "../assets/world_map_nobg.png";
 
 export default function About() {
   const flags = Array.from({ length: globalReach.flagCount }, (_, i) => i + 1);
@@ -56,15 +57,17 @@ export default function About() {
             subheading={globalReach.subheading}
             align="center"
           />
+          <img src={worldmap} alt="" loading="lazy" className={styles.map}/>
           <Reveal className={styles.flagGrid}>
-            {flags.map((n) => (
+            {/* {flags.map((n) => (
               <img
                 key={n}
                 src={`${globalReach.flagBase}${n}.svg`}
                 alt=""
                 loading="lazy"
               />
-            ))}
+            ))} */}
+            
           </Reveal>
         </div>
       </section>

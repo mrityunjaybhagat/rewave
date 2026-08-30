@@ -1,0 +1,182 @@
+.wrap {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  align-items: center;
+  gap: 8px;
+  outline: none;
+}
+
+/* ================= WHEEL (big circle, bleeds off the left edge) ================= */
+.wheelZone {
+  --wheel-size: 350px;
+  position: relative;
+  width: var(--wheel-size);
+  height: var(--wheel-size);
+  margin-left: -115px;
+  overflow: visible;
+}
+
+.wheel {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 30px 60px rgba(7, 21, 39, 0.22));
+}
+
+.wheelBase { fill: var(--neutral-100); }
+
+.wedgeStroke {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 3;
+  opacity: 0.9;
+}
+
+.wheelRing {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 6;
+}
+
+/* Fixed centre badge — sits over the wheel's axis, never rotates */
+.badge {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 14px 34px rgba(7, 21, 39, 0.28), 0 0 0 6px rgba(255, 255, 255, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+}
+.badge img { width: 42px; height: auto; }
+
+/* Fixed marker at the anchor point (right edge of the wheel) showing
+   where the "active" wedge is read from */
+.anchorMark {
+  position: absolute;
+  top: 50%;
+  right: -2px;
+  width: 17px;
+  height: 17px;
+  transform: translate(50%, -50%) rotate(45deg);
+  background: var(--green-500);
+  border-radius: 5px;
+  box-shadow: 0 6px 16px rgba(63, 172, 106, 0.4);
+  z-index: 3;
+}
+
+/* ================= CONTENT PANEL ================= */
+.panel { max-width: none; width: 100%; text-align:center;}
+
+.counter {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--body-light);
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+}
+
+.categoryName {
+  font-size: clamp(28px, 3.4vw, 40px);
+  font-weight: 700;
+  margin-bottom: 32px;
+}
+
+.itemsRow {
+  display:flex;
+  gap: 30px;
+  margin-bottom: 34px;
+  animation: fadeSlideIn 0.5s cubic-bezier(.25,.85,.35,1);
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.item { text-align: center; }
+.itemPhoto {
+  width:150px;
+  height:150px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 12px;
+  background: var(--neutral-100);
+  box-shadow: 0 0 0 1px var(--line), var(--shadow-soft);
+}
+.itemPhoto img { width: 100%; height: 100%; object-fit: cover; }
+.item span { font-size: 14px; font-weight: 500; color: var(--ink); }
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  align-items:center;
+  justify-content: center;
+}
+
+.ctrlBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--line-strong);
+  background: #fff;
+  color: var(--ink);
+  padding: 12px 16px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: border-color .2s ease, transform .2s ease, background .2s ease, color .2s ease;
+}
+.ctrlBtn:hover { border-color: var(--teal-500); color: var(--teal-600); transform: translateY(-1px); }
+
+.ctrlNext {
+  padding: 12px 22px;
+  background: linear-gradient(100deg, var(--teal-600), var(--ocean-600));
+  border-color: transparent;
+  color: #fff;
+  box-shadow: 0 14px 28px rgba(18, 105, 156, 0.28);
+}
+.ctrlNext:hover { color: #fff; transform: translateY(-2px); }
+
+.dots { display: flex; gap: 8px; margin-left: 8px; }
+.dot, .dotActive {
+  border: none;
+  padding: 0;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--line-strong);
+  transition: width .25s ease, background .25s ease;
+}
+.dot { width: 8px; }
+.dot:hover { background: var(--teal-500); }
+.dotActive { width: 24px; background: var(--green-500); }
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 980px) {
+  .wrap { grid-template-columns: 1fr; gap: 10px; text-align: center; justify-items: center; }
+  .wheelZone { --wheel-size: 300px; margin-left: 0; margin-bottom: 10px; }
+  .panel { max-width: 100%; }
+  .itemsRow { justify-content: center; }
+  .controls { justify-content: center; }
+  .itemPhoto{width: 120px; height: 120px;}
+}
+
+@media (max-width: 480px) {
+  .wheelZone { --wheel-size: 240px; }
+  .badge { width: 62px; height: 62px; }
+  .badge img { width: 34px; }
+  .itemsRow { gap: 18px; flex-wrap: wrap; }
+  .itemPhoto { width: 74px; height: 74px; }
+}
